@@ -2,7 +2,7 @@
 
 Practical bilingual (English / Traditional Chinese 繁體中文) spreadsheet templates for everyday planning — budget & habits, study & exams, freelancer invoices, pet care and home maintenance, subscriptions & bills, workout logs, home baking & handmade pricing, reading lists, small-shop inventory and vocabulary review, mini CRM & customer tracking, small team task boards. Free trials and free full versions on GitHub; full versions also on Payhip and Ko-fi.
 
-實用雙語（English / 繁體中文）試算表範本：預算與習慣追蹤、學習與考試規劃、自由工作者發票、寵物照護與家居維修保養、訂閱與定期帳單、健身訓練紀錄、烘焙及手作成本定價、閱讀清單、小店庫存補貨與生字複習、個人賣家客戶管理、小團隊任務看板。GitHub 有免費試用版與免費完整版，完整版亦可於 Payhip 與 Ko-fi 購買。
+實用雙語（English / 繁體中文）試算表範本：預算與習慣追蹤、學習與考試規劃、自由工作者發票、寵物照護與家居維修保養、訂閱與定期帳單、健身訓練紀錄、烘焙及手作成本定價、閱讀清單、小店庫存補貨與生字複習、迷你客戶關係管理、小團隊任務看板。GitHub 有免費試用版與免費完整版，完整版亦可於 Payhip 與 Ko-fi 購買。
 
 ## Templates / 範本目錄
 
@@ -17,8 +17,8 @@ Practical bilingual (English / Traditional Chinese 繁體中文) spreadsheet tem
 - [Bilingual reading list, progress & library loans tracker (free trial)](https://github.com/the-little-tools/reading-list-tracker-trial) — 雙語閱讀清單、進度與圖書館借閱追蹤範本（免費試用）
 - [Bilingual small shop inventory & reorder tracker template (free trial)](https://github.com/the-little-tools/small-shop-inventory-trial) — 雙語小店庫存與補貨追蹤範本（免費試用）
 - [Bilingual vocabulary review & spaced repetition tracker (free trial)](https://github.com/the-little-tools/vocabulary-review-trial) — 雙語生字複習與間隔重複追蹤範本（免費試用）
-- [Bilingual Mini CRM & Customer Tracker Template — 雙語個人賣家客戶管理範本](https://github.com/the-little-tools/mini-crm-spreadsheet-trial)
-- [Bilingual Small Team Task Board (Kanban & Gantt) Template — 雙語小團隊任務看板範本](https://github.com/the-little-tools/small-team-task-board-trial)
+- [Bilingual Mini CRM & Customer Tracker Template — 雙語迷你客戶管理追蹤表範本](https://github.com/the-little-tools/mini-crm-spreadsheet-trial)
+- [Bilingual Small Team Task Board & Kanban Planner Template — 雙語小團隊任務看板範本](https://github.com/the-little-tools/small-team-task-board-trial)
 
 ## Format / 格式
 
